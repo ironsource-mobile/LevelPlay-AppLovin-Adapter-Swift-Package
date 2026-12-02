@@ -8,7 +8,7 @@ let package = Package(
     .library(name: "AppLovinAdapter", targets: ["AppLovinAdapter"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package", exact: "13.7.0"),
+    .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package", exact: "13.7.1"),
     .package(url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package", "9.2.0"..<"10.0.0"),
   ],
   targets: [
@@ -22,8 +22,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "AppLovinAdapterSDK",
-      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/applovin-adapter/5.10.0/ISAppLovinAdapter5.10.0.zip",
-      checksum: "e97efee323b57abe1f3b2639a747ca8753dd87ab3ca397358678d2e8d1c0e838"
+      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/applovin-adapter/5.11.0/ISAppLovinAdapter5.11.0.zip",
+      checksum: "725efc3832c565a1d5102d852ab6c3e9c69999a4f2688c3eaa8ab865552ea547"
     )
   ]
 )
